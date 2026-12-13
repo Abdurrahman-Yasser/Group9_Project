@@ -6,7 +6,7 @@ namespace OrderInfo
     // Sam's Work - Revised - Refined
     public class OrderService
     {
-        private List<Order> orders; 
+        public List<Order> orders; 
         private readonly ProductService _productService;
 
         public OrderService(ProductService productService)
